@@ -1,0 +1,116 @@
+district,agenda,action,owner,due,status,proof
+Ambala,Road safety,Repair the five most dangerous spots,Roads officer,2026-12-26,In progress,no
+Ambala,Education,Move teachers to schools with the largest gaps,Education officer,2027-01-13,Not started,no
+Ambala,Public grievances,Clear complaints past their time limit,Grievance officer,2026-11-12,In progress,no
+Ambala,Water,Clean drains before the monsoon,Water officer,2026-12-02,Not started,no
+Ambala,Industry and jobs,Open a creche at the industrial estate,Industries officer,2027-03-16,Not started,no
+Kurukshetra,Public grievances,Clear complaints past their time limit,Grievance officer,2026-12-29,In progress,no
+Kurukshetra,Drug prevention,Follow up people who finished treatment,Social justice officer,2026-10-31,In progress,no
+Kurukshetra,Farming,Settle verified farmer payments,Agriculture officer,2027-03-14,In progress,no
+Kurukshetra,Water,Prepare village water budgets,Water officer,2026-11-29,In progress,no
+Kurukshetra,Industry and jobs,Hold the monthly industry meeting,Industries officer,2026-11-25,Done,yes
+Panchkula,Road safety,Clear overdue pothole complaints,Roads officer,2027-01-07,In progress,no
+Panchkula,Public grievances,Clear complaints past their time limit,Grievance officer,2026-12-10,Done,yes
+Panchkula,Farming,Hold village camps on crop change,Agriculture officer,2026-12-19,Done,yes
+Panchkula,E-Office,Start all new files on e-Office,E-Office officer,2026-11-02,Not started,no
+Panchkula,Water,Prepare village water budgets,Water officer,2027-02-20,Not started,no
+Yamunanagar,Cleanliness,Start four-bin collection in every ward,Municipal officer,2027-03-10,Done,no
+Yamunanagar,Health,Visit homes of children who missed vaccines,Health officer,2027-02-15,Done,yes
+Yamunanagar,Public grievances,Clear complaints past their time limit,Grievance officer,2026-11-24,In progress,no
+Yamunanagar,E-Office,Review files pending over 30 days each week,E-Office officer,2027-02-22,Done,no
+Yamunanagar,Girls' welfare,Build missing anganwadi toilets,Women and child officer,2027-02-05,Not started,no
+Faridabad,Water,Clean drains before the monsoon,Water officer,2026-11-01,In progress,no
+Faridabad,Public grievances,Call back one in ten citizens before closing,Grievance officer,2027-03-25,Done,yes
+Faridabad,Farming,Settle verified farmer payments,Agriculture officer,2027-03-02,Not started,no
+Faridabad,Drug prevention,Recheck villages declared drug-free,Social justice officer,2027-01-07,In progress,no
+Faridabad,Major projects,Release pending contractor payments,Projects officer,2026-12-14,Done,yes
+Nuh,Water,Clean drains before the monsoon,Water officer,2026-11-13,Done,no
+Nuh,Girls' welfare,Inspect ultrasound centres with unusual patterns,Women and child officer,2027-01-11,Done,no
+Nuh,Education,Start a daily reading hour,Education officer,2026-10-17,Done,yes
+Nuh,Health,Register pregnancies in the first three months,Health officer,2027-03-12,In progress,no
+Nuh,Major projects,Release pending contractor payments,Projects officer,2027-02-11,Done,yes
+Palwal,Major projects,Release pending contractor payments,Projects officer,2026-11-19,In progress,no
+Palwal,Education,Start a daily reading hour,Education officer,2027-02-02,In progress,no
+Palwal,Drug prevention,Recheck villages declared drug-free,Social justice officer,2027-01-17,In progress,no
+Palwal,Road safety,Clear overdue pothole complaints,Roads officer,2027-01-11,In progress,no
+Palwal,Public grievances,Clear complaints past their time limit,Grievance officer,2026-12-21,Done,yes
+Gurugram,Public grievances,Call back one in ten citizens before closing,Grievance officer,2026-11-12,Done,no
+Gurugram,Girls' welfare,Inspect ultrasound centres with unusual patterns,Women and child officer,2026-11-18,Not started,no
+Gurugram,Farming,Hold village camps on crop change,Agriculture officer,2026-11-23,In progress,no
+Gurugram,Drug prevention,Follow up people who finished treatment,Social justice officer,2026-11-12,Not started,no
+Gurugram,Health,Register pregnancies in the first three months,Health officer,2027-02-13,In progress,no
+Mahendragarh,Road safety,Repair the five most dangerous spots,Roads officer,2027-03-31,In progress,no
+Mahendragarh,Farming,Settle verified farmer payments,Agriculture officer,2027-03-18,In progress,no
+Mahendragarh,Health,Visit homes of children who missed vaccines,Health officer,2026-10-23,In progress,no
+Mahendragarh,Water,Clean drains before the monsoon,Water officer,2026-11-14,In progress,no
+Mahendragarh,Public grievances,Call back one in ten citizens before closing,Grievance officer,2026-10-16,Not started,no
+Rewari,E-Office,Start all new files on e-Office,E-Office officer,2027-02-27,In progress,no
+Rewari,Road safety,Clear overdue pothole complaints,Roads officer,2026-12-05,Not started,no
+Rewari,Cleanliness,Repair sewage plants below standard,Municipal officer,2027-02-14,In progress,no
+Rewari,Drug prevention,Recheck villages declared drug-free,Social justice officer,2027-03-26,Done,yes
+Rewari,Girls' welfare,Build missing anganwadi toilets,Women and child officer,2027-03-06,In progress,no
+Fatehabad,Drug prevention,Follow up people who finished treatment,Social justice officer,2026-11-10,In progress,no
+Fatehabad,Industry and jobs,Hold the monthly industry meeting,Industries officer,2026-12-19,In progress,no
+Fatehabad,Water,Clean drains before the monsoon,Water officer,2027-01-04,Done,no
+Fatehabad,Girls' welfare,Inspect ultrasound centres with unusual patterns,Women and child officer,2026-10-27,In progress,no
+Fatehabad,E-Office,Review files pending over 30 days each week,E-Office officer,2026-12-29,Done,no
+Hansi,Cleanliness,Repair sewage plants below standard,Municipal officer,2026-10-18,Done,no
+Hansi,Girls' welfare,Inspect ultrasound centres with unusual patterns,Women and child officer,2026-12-11,In progress,no
+Hansi,Water,Clean drains before the monsoon,Water officer,2027-03-12,Not started,no
+Hansi,E-Office,Start all new files on e-Office,E-Office officer,2026-10-15,Done,no
+Hansi,Public grievances,Clear complaints past their time limit,Grievance officer,2027-03-14,In progress,no
+Hisar,Girls' welfare,Inspect ultrasound centres with unusual patterns,Women and child officer,2027-03-24,In progress,no
+Hisar,Education,Move teachers to schools with the largest gaps,Education officer,2026-10-22,In progress,no
+Hisar,Cleanliness,Start four-bin collection in every ward,Municipal officer,2027-01-29,Not started,no
+Hisar,Water,Clean drains before the monsoon,Water officer,2026-11-24,In progress,no
+Hisar,Drug prevention,Follow up people who finished treatment,Social justice officer,2026-11-27,In progress,no
+Jind,E-Office,Start all new files on e-Office,E-Office officer,2027-01-28,In progress,no
+Jind,Farming,Hold village camps on crop change,Agriculture officer,2027-01-18,Not started,no
+Jind,Major projects,Fix a firm date for each delayed project,Projects officer,2027-02-21,In progress,no
+Jind,Girls' welfare,Inspect ultrasound centres with unusual patterns,Women and child officer,2026-12-04,In progress,no
+Jind,Drug prevention,Recheck villages declared drug-free,Social justice officer,2026-10-29,In progress,no
+Sirsa,Girls' welfare,Build missing anganwadi toilets,Women and child officer,2026-12-30,In progress,no
+Sirsa,Education,Move teachers to schools with the largest gaps,Education officer,2026-10-31,In progress,no
+Sirsa,Industry and jobs,Hold the monthly industry meeting,Industries officer,2026-12-24,Done,no
+Sirsa,Public grievances,Clear complaints past their time limit,Grievance officer,2026-11-19,In progress,no
+Sirsa,Farming,Settle verified farmer payments,Agriculture officer,2026-10-17,Done,yes
+Kaithal,Cleanliness,Start four-bin collection in every ward,Municipal officer,2026-11-23,In progress,no
+Kaithal,Industry and jobs,Hold the monthly industry meeting,Industries officer,2026-12-08,In progress,no
+Kaithal,Public grievances,Clear complaints past their time limit,Grievance officer,2027-02-07,Done,no
+Kaithal,Farming,Hold village camps on crop change,Agriculture officer,2027-03-13,Not started,no
+Kaithal,E-Office,Start all new files on e-Office,E-Office officer,2027-03-02,Done,yes
+Karnal,Road safety,Repair the five most dangerous spots,Roads officer,2027-02-28,Not started,no
+Karnal,Drug prevention,Follow up people who finished treatment,Social justice officer,2027-03-29,Not started,no
+Karnal,Farming,Settle verified farmer payments,Agriculture officer,2026-12-20,Not started,no
+Karnal,Public grievances,Call back one in ten citizens before closing,Grievance officer,2027-02-07,In progress,no
+Karnal,Health,Register pregnancies in the first three months,Health officer,2027-02-10,Done,no
+Panipat,Public grievances,Clear complaints past their time limit,Grievance officer,2026-12-24,In progress,no
+Panipat,Farming,Hold village camps on crop change,Agriculture officer,2027-02-04,Done,no
+Panipat,Girls' welfare,Build missing anganwadi toilets,Women and child officer,2027-01-26,In progress,no
+Panipat,Cleanliness,Start four-bin collection in every ward,Municipal officer,2027-01-29,Done,yes
+Panipat,Major projects,Release pending contractor payments,Projects officer,2026-10-29,In progress,no
+Bhiwani,Girls' welfare,Build missing anganwadi toilets,Women and child officer,2026-12-03,Not started,no
+Bhiwani,Public grievances,Clear complaints past their time limit,Grievance officer,2027-03-17,In progress,no
+Bhiwani,E-Office,Start all new files on e-Office,E-Office officer,2026-10-27,Done,yes
+Bhiwani,Education,Start a daily reading hour,Education officer,2026-10-22,Not started,no
+Bhiwani,Health,Visit homes of children who missed vaccines,Health officer,2026-12-21,Done,no
+Charkhi Dadri,Girls' welfare,Inspect ultrasound centres with unusual patterns,Women and child officer,2026-10-19,Done,yes
+Charkhi Dadri,Cleanliness,Repair sewage plants below standard,Municipal officer,2027-01-22,In progress,no
+Charkhi Dadri,Farming,Hold village camps on crop change,Agriculture officer,2027-01-30,In progress,no
+Charkhi Dadri,Major projects,Release pending contractor payments,Projects officer,2027-03-02,In progress,no
+Charkhi Dadri,Health,Register pregnancies in the first three months,Health officer,2026-11-06,In progress,no
+Jhajjar,Road safety,Clear overdue pothole complaints,Roads officer,2026-11-24,Not started,no
+Jhajjar,Industry and jobs,Open a creche at the industrial estate,Industries officer,2026-12-25,In progress,no
+Jhajjar,Health,Visit homes of children who missed vaccines,Health officer,2026-12-21,Done,yes
+Jhajjar,Education,Move teachers to schools with the largest gaps,Education officer,2026-12-01,Not started,no
+Jhajjar,Water,Prepare village water budgets,Water officer,2027-03-24,Done,no
+Rohtak,Girls' welfare,Inspect ultrasound centres with unusual patterns,Women and child officer,2026-11-20,Done,yes
+Rohtak,Industry and jobs,Hold the monthly industry meeting,Industries officer,2027-03-11,Not started,no
+Rohtak,Education,Start a daily reading hour,Education officer,2026-12-25,Not started,no
+Rohtak,E-Office,Review files pending over 30 days each week,E-Office officer,2027-03-24,Done,yes
+Rohtak,Health,Register pregnancies in the first three months,Health officer,2026-11-09,In progress,no
+Sonipat,Major projects,Fix a firm date for each delayed project,Projects officer,2026-12-22,In progress,no
+Sonipat,Road safety,Clear overdue pothole complaints,Roads officer,2027-03-15,Done,no
+Sonipat,Industry and jobs,Open a creche at the industrial estate,Industries officer,2026-10-18,Not started,no
+Sonipat,Water,Prepare village water budgets,Water officer,2026-11-01,Done,yes
+Sonipat,E-Office,Review files pending over 30 days each week,E-Office officer,2027-01-09,Done,yes

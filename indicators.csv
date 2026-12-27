@@ -1,0 +1,29 @@
+agenda,indicator,unit,better,floor,target
+Road safety,Deaths per 100 crashes,,lower,60,30
+Road safety,Pothole complaints fixed on time,%,higher,30,95
+Road safety,Dangerous spots repaired,%,higher,0,100
+Public grievances,Complaints closed on time,%,higher,40,98
+Public grievances,Complaints reopened,%,lower,30,5
+Public grievances,Citizens satisfied when called back,%,higher,30,85
+Major projects,Large projects on schedule,%,higher,30,95
+Major projects,Capital budget spent,%,higher,30,95
+Cleanliness,Waste separated at home,%,higher,0,90
+Cleanliness,Sewage plants meeting standards,%,higher,40,100
+Industry and jobs,Industry issues resolved,%,higher,20,90
+Industry and jobs,Women in the labour force,%,higher,10,40
+Health,Children fully immunised,%,higher,70,99
+Health,Pregnancies registered early,%,higher,50,95
+Health,TB patients treated successfully,%,higher,60,95
+Girls' welfare,"Girls born per 1,000 boys",,higher,850,950
+Girls' welfare,Anganwadis with a working toilet,%,higher,50,100
+Education,Class 3 children reading at level,%,higher,20,80
+Education,Teacher posts vacant,%,lower,40,5
+Water,Flooding spots fixed,%,higher,0,100
+Water,"Groundwater drawn, share of yearly supply",%,lower,180,95
+Farming,Farmers paid on time,%,higher,50,99
+Farming,Farmland moved to less thirsty crops,%,higher,0,30
+Drug prevention,Villages verified drug-free,%,higher,10,80
+Drug prevention,People followed up after treatment,%,higher,20,95
+E-Office,Files handled on e-Office,%,higher,20,100
+E-Office,Files cleared on time,%,higher,40,95
+E-Office,Files pending over 30 days,%,lower,40,5
